@@ -1366,7 +1366,7 @@ button.btn{background-color:transparent;font-family:var(--f-ui);cursor:pointer}
 #site#site main:not(#p-rezervacija):not(#p-admin) h2:not(.script){font-size:32px}
 #site#site main:not(#p-rezervacija):not(#p-admin) h3:not(.script):not(#p-rituali .offer h3){font-size:26px}
 }
-#site#site .mmenu nav a{font-family:'Noto Serif Display',var(--f-disp);font-weight:300;font-size:34px;letter-spacing:-.01em;line-height:1.15;text-transform:lowercase}
+#site#site .mmenu nav a{font-family:'Imbue SS','Imbue',var(--f-disp);font-weight:300;font-size:44px;letter-spacing:.05em;line-height:1.12;text-transform:uppercase}
 #site#site .price{font-size:25px;letter-spacing:0}
 #site#site .menu4 .t{font-size:clamp(27px,2.6vw,38px);font-weight:300;text-transform:lowercase;letter-spacing:-.01em}
 #site#site .bon .mn{font-size:32px;font-weight:300}
