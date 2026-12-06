@@ -1775,7 +1775,7 @@ button.btn{background-color:transparent;font-family:var(--f-ui);cursor:pointer}
 #site#site#site#site#site .ftr .legal a.ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
 #site#site#site#site#site .ftr .legal a.ic svg .d{fill:currentColor}
 #site#site#site#site#site .ftr .legal span:last-child{order:2;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px}
-#site#site#site#site#site .ftr .legal span:nth-child(2){order:3;font-size:12px;opacity:.55}
+#site#site#site#site#site .ftr .legal span:nth-child(2){order:3;font-size:12px;opacity:.72}
 }
 /* uvjeti otkazivanja: zahvala svijetlim slovima (ne narančasto) */
 #site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site .canc p.ch{color:var(--ink)!important}
