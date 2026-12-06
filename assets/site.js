@@ -118,3 +118,11 @@ new ResizeObserver(fit).observe(s);if(document.fonts&&document.fonts.ready)docum
     e.preventDefault();window.location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(msg);
   });
 })();
+/* pozadinske slike nizih dijelova: ucitaj tek kad se dio priblizi ili nakon ucitavanja stranice */
+(function(){var imgs=[].slice.call(document.querySelectorAll('img[data-src]'));if(!imgs.length)return;
+function ld(i){var s=i.getAttribute('data-src');if(s){i.src=s;i.removeAttribute('data-src');}}
+function all(){imgs.forEach(ld);}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){[].forEach.call(e.target.querySelectorAll('img[data-src]'),ld);io.unobserve(e.target);}});},{rootMargin:'1200px 0px'});
+imgs.forEach(function(i){io.observe(i.closest('section')||i.parentNode);});}else{all();}
+if(document.readyState==='complete'){setTimeout(all,1800);}else{window.addEventListener('load',function(){setTimeout(all,1800);});}
+})();
