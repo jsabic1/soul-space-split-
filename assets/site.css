@@ -1794,7 +1794,7 @@ button.btn{background-color:transparent;font-family:var(--f-ui);cursor:pointer}
 /* cjenik */
 .pg-cjenik .cj{position:relative;padding:clamp(72px,8vw,120px) clamp(22px,5vw,60px) clamp(80px,9vw,130px);overflow:hidden}
 .pg-cjenik .cj-bg{position:absolute;inset:0;background:linear-gradient(rgba(27,15,9,.55),rgba(27,15,9,.72)),url(img/cjenik-ruke.jpg) center top/cover no-repeat;z-index:0}
-@media(min-width:901px){.pg-cjenik .cj-bg{background-attachment:scroll,fixed}}
+@media(min-width:901px){.pg-cjenik .cj-bg{background-attachment:scroll,fixed;background-position:center,center 44%}}
 .pg-cjenik .cj-in{position:relative;z-index:1;max-width:900px;margin:0 auto}
 .pg-cjenik .cj-h{text-align:center;margin:0 0 clamp(56px,7vw,96px)}
 #site#site#site .pg-cjenik h1{font-family:'Imbue SS',sans-serif!important;font-weight:300!important;text-transform:uppercase!important;letter-spacing:.05em!important;font-size:clamp(46px,6vw,72px)!important;line-height:1.05!important;margin:0 0 18px}
@@ -1848,14 +1848,6 @@ button.btn{background-color:transparent;font-family:var(--f-ui);cursor:pointer}
 
 /* rituali hero: naslov u dva reda na desktopu */#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site .rhero h1 br.hb{display:none}
 @media (min-width:901px){#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site .rhero h1 br.hb{display:inline}}
-
-/* cjenik: sve centrirano */
-#site#site#site .pg-cjenik .cj-i h2{text-align:center!important}
-#site .pg-cjenik .cj-r{grid-template-columns:1fr;justify-items:center;gap:22px}
-#site .pg-cjenik .cj-t{text-align:center}
-#site .pg-cjenik .cj-t p{margin-left:auto;margin-right:auto}
-#site .pg-cjenik .cj-p{grid-template-columns:auto auto auto auto;justify-content:center}
-#site .pg-cjenik .cj-p .b{min-width:0}
 /* Quicksand za podnaslov i tekst (29.11.2026.) */
 @font-face{font-family:'Quicksand';font-style:normal;font-weight:300;font-display:swap;src:url(fonts/quicksand-latin-ext-300-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:'Quicksand';font-style:normal;font-weight:300;font-display:swap;src:url(fonts/quicksand-latin-300-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
