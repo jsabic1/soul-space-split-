@@ -109,7 +109,7 @@ new ResizeObserver(fit).observe(s);if(document.fonts&&document.fonts.ready)docum
   var MSG=EN?"Hello! I would like to book a massage at Soul Space.":"Pozdrav! Željela bih rezervirati termin za masažu u Soul Space.";
   var SUB=EN?['Booking — Soul Space','Gift voucher — Soul Space']:['Rezervacija termina — Soul Space','Poklon bon — Soul Space'];
   function isMobile(){return /Android|iPhone|iPad|iPod|Windows Phone|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent||'');}
-  /* računalo: prozor s izborom WhatsApp / Gmail / drugi e-mail */
+  /* računalo: prozor s izborom WhatsApp / Gmail / Outlook */
   var box=null,opener=null;
   function close(){if(!box)return;box.classList.remove('on');document.removeEventListener('keydown',key);var b=box;box=null;setTimeout(function(){if(b.parentNode)b.parentNode.removeChild(b);},250);if(opener&&opener.focus)opener.focus();}
   function key(e){if(e.key==='Escape')close();}
@@ -117,7 +117,7 @@ new ResizeObserver(fit).observe(s);if(document.fonts&&document.fonts.ready)docum
     if(box)close();opener=from;
     box=document.createElement('div');box.className='ssm';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label',title);
     box.innerHTML='<div class="ssm-p"><button type="button" class="ssm-x" aria-label="'+(EN?'Close':'Zatvori')+'">&times;</button><p class="ssm-t"></p>'+
-      '<a class="ssm-b" target="_blank" rel="noopener">WhatsApp</a><a class="ssm-b" target="_blank" rel="noopener">Gmail</a><a class="ssm-b">'+(EN?'Other e-mail':'Drugi e-mail')+'</a>'+
+      '<a class="ssm-b" target="_blank" rel="noopener">WhatsApp</a><a class="ssm-b" target="_blank" rel="noopener">Gmail</a><a class="ssm-b" target="_blank" rel="noopener">Outlook</a>'+
       '<p class="ssm-c">'+EMAIL+'<br>+385 95 536 3341</p></div>';
     box.querySelector('.ssm-t').textContent=title;
     var l=box.querySelectorAll('.ssm-b');l[0].href=wa;l[1].href=gmail;l[2].href=mail;
@@ -135,7 +135,7 @@ new ResizeObserver(fit).observe(s);if(document.fonts&&document.fonts.ready)docum
     e.preventDefault();
     choose((a.textContent||'').replace(/\s+/g,' ').trim(),wa,
       'https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(EMAIL)+'&su='+encodeURIComponent(sub)+'&body='+encodeURIComponent(msg),
-      'mailto:'+EMAIL+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(msg),a);
+      'https://outlook.live.com/mail/0/deeplink/compose?to='+encodeURIComponent(EMAIL)+'&subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(msg),a);
   });
 })();
 /* pozadinske slike nizih dijelova: ucitaj tek kad se dio priblizi ili nakon ucitavanja stranice */
