@@ -1873,3 +1873,5 @@ button.btn{background-color:transparent;font-family:var(--f-ui);cursor:pointer}
 .ssm-c{margin:26px 0 0;font-family:'Quicksand',sans-serif;font-weight:300;font-size:15px;line-height:1.8;color:#E3CFB4;-webkit-user-select:all;user-select:text}
 /* o meni (desktop): fotografija pocinje ispod zaglavlja i drzi se gornjeg ruba, da se vidi Dianina glava */
 @media (min-width:901px){#site#site#site .pin.half.ph-top img{top:var(--hh,113px);height:calc(100vh - var(--hh,113px));object-position:50% 0;transform-origin:50% 0}}
+/* naslovna (desktop): fotografija iza "razliku osjetis vec prvi put" pocinje ispod zaglavlja, da se vidi Dianina glava */
+@media (min-width:901px){#site#site#site .quote.midcta .pin img{top:var(--hh,113px);height:calc(100vh - var(--hh,113px));object-position:50% 10%;transform-origin:50% 10%}}
