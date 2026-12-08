@@ -1868,3 +1868,15 @@ button.btn{background-color:transparent;font-family:var(--f-ui);cursor:pointer}
 #site#site#site#site#site#site#site#site :is(#p-rituali,#p-rituals) .offer p.bzn{font-size:14px;line-height:1.5;letter-spacing:.03em;opacity:.62;margin:16px 0 0;max-width:none;text-wrap:balance}
 #site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site main .hero .hero-sub{font-size:clamp(16.5px,1.25vw,20px)!important}
 @media (max-width:600px){#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site#site #p-naslovna .hero.hero-home h1{font-size:clamp(56px,16.8vw,68px)!important}}
+/* prozor s izborom načina javljanja (računalo) */
+.ssm{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(31,15,10,.78);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;transition:opacity .22s ease}
+.ssm.on{opacity:1}
+.ssm-p{position:relative;width:100%;max-width:420px;background:#2C1610;border:1px solid rgba(244,232,214,.26);padding:54px 44px 40px;text-align:center;transform:translateY(10px);transition:transform .22s ease}
+.ssm.on .ssm-p{transform:none}
+.ssm-x{all:unset;position:absolute;right:16px;top:10px;width:40px;height:40px;line-height:40px;text-align:center;font:300 30px/40px 'Jost',sans-serif;color:#F4E8D6;cursor:pointer;opacity:.75}
+.ssm-x:hover,.ssm-x:focus-visible{opacity:1}
+.ssm-t{margin:0 0 30px;font-family:'Imbue SS','Imbue',serif;font-weight:300;font-size:44px;line-height:1.05;letter-spacing:.05em;text-transform:uppercase;color:#F4E8D6}
+.ssm-b{display:block;margin:0 0 14px;padding:17px 20px;border:1px solid #F6EDDF;color:#F6EDDF;text-decoration:none;font-family:'Jost',sans-serif;font-weight:400;font-size:14px;letter-spacing:.24em;text-transform:uppercase;transition:background .2s ease,color .2s ease}
+.ssm-b:hover,.ssm-b:focus-visible{background:#F6EDDF;color:#2C1610;outline:none}
+.ssm-c{margin:26px 0 0;font-family:'Quicksand',sans-serif;font-weight:300;font-size:15px;line-height:1.8;color:#E3CFB4;-webkit-user-select:all;user-select:text}
+
