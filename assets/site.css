@@ -1871,4 +1871,5 @@ button.btn{background-color:transparent;font-family:var(--f-ui);cursor:pointer}
 .ssm-b{display:block;margin:0 0 14px;padding:17px 20px;border:1px solid #F6EDDF;color:#F6EDDF;text-decoration:none;font-family:'Jost',sans-serif;font-weight:400;font-size:14px;letter-spacing:.24em;text-transform:uppercase;transition:background .2s ease,color .2s ease}
 .ssm-b:hover,.ssm-b:focus-visible{background:#F6EDDF;color:#2C1610;outline:none}
 .ssm-c{margin:26px 0 0;font-family:'Quicksand',sans-serif;font-weight:300;font-size:15px;line-height:1.8;color:#E3CFB4;-webkit-user-select:all;user-select:text}
-
+/* o meni (desktop): fotografija pocinje ispod zaglavlja i drzi se gornjeg ruba, da se vidi Dianina glava */
+@media (min-width:901px){#site#site#site .pin.half.ph-top img{top:var(--hh,113px);height:calc(100vh - var(--hh,113px));object-position:50% 0;transform-origin:50% 0}}
