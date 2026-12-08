@@ -103,7 +103,7 @@ function fit(){var key=window.innerWidth+'x'+s.offsetWidth;if(key===last)return;
  var dx=Math.max(0,Math.round(tb.left-120-rest));h.style.setProperty('position','relative','important');h.style.setProperty('left',dx+'px','important');h.style.setProperty('width','calc(100% - '+dx+'px)','important');
  var mt=parseFloat(getComputedStyle(t).marginTop)||0,d=Math.round(a[0].bottom+52-tb.top);t.style.setProperty('margin-top',(mt+d)+'px','important');}
 new ResizeObserver(fit).observe(s);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){last='';fit()});})();
-/* dok nema sustava rezervacija: gumbi „rezerviraj” i „kupi” otvaraju WhatsApp (mobitel) ili email (računalo) */
+/* dok nema sustava rezervacija: gumbi „rezerviraj” i „kupi” otvaraju WhatsApp na svim uređajima */
 (function(){
   var EN=document.documentElement.lang==='en',PHONE='385955363341',EMAIL='soul.space.split@gmail.com';
   var MSG=EN?"Hello! I would like to book a massage at Soul Space.":"Pozdrav! Željela bih rezervirati termin za masažu u Soul Space.";
@@ -114,8 +114,7 @@ new ResizeObserver(fit).observe(s);if(document.fonts&&document.fonts.ready)docum
     var bon=a.dataset.wa==='bon',msg=MSG,sub=SUB[bon?1:0];
     if(bon){var b=document.querySelector('#p-poklon-bon .bon .seg button.on'),m=b?parseInt(b.textContent,10):0;
       msg=EN?('Hello! I would like to buy a '+(m?m+'-minute ':'')+'gift voucher.'):('Pozdrav! Željela bih kupiti poklon bon'+(m?' od '+m+' minuta':'')+'.');}
-    if(isMobile()){a.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg);return;}
-    e.preventDefault();window.location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(msg);
+    a.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg);a.target='_blank';a.rel='noopener';
   });
 })();
 /* pozadinske slike nizih dijelova: ucitaj tek kad se dio priblizi ili nakon ucitavanja stranice */
